@@ -353,3 +353,8 @@ function isSessionRecordError(error: any): boolean {
 	const errorMessage = error?.message || error?.toString() || ''
 	return DECRYPTION_RETRY_CONFIG.sessionRecordErrors.some(errorPattern => errorMessage.includes(errorPattern))
 }
+
+export const SERVER_ERROR_CODES = {
+	MissingTcToken: '463',
+	SmaxInvalid: '479'
+} as const
